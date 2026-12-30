@@ -1,0 +1,98 @@
+{
+  "name": "Demo: Missed Call Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "demo-missed-call",
+        "options": {}
+      },
+      "id": "b1",
+      "name": "Missed Call Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "alert",
+              "value": "Missed call from {{$json.caller}} at {{$json.time}}. Call back within 15 minutes."
+            },
+            {
+              "name": "caller",
+              "value": "={{$json.caller}}"
+            }
+          ]
+        }
+      },
+      "id": "b2",
+      "name": "Format Alert",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        460,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://example.com/placeholder-sheet-webhook",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "alert",
+              "value": "={{$json.alert}}"
+            },
+            {
+              "name": "caller",
+              "value": "={{$json.caller}}"
+            }
+          ]
+        }
+      },
+      "id": "b3",
+      "name": "Send to Sheet or Webhook (placeholder)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [
+        700,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Missed Call Webhook": {
+      "main": [
+        [
+          {
+            "node": "Format Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Alert": {
+      "main": [
+        [
+          {
+            "node": "Send to Sheet or Webhook (placeholder)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

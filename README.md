@@ -2,23 +2,44 @@
 
 Sanitized case studies from GoHighLevel and n8n automation work by Muhammad Hassan Raza. Every system here was built and tested end to end in demo accounts with fictional businesses. No client names, contact details, credentials or private data appear in this repository.
 
-## GoHighLevel systems
+Nine years in support and monitoring since 2015. Microsoft Certified: Azure AI Fundamentals (AI-901).
 
-I have built and tested 13 complete GoHighLevel niche systems. Each system includes:
+## GoHighLevel case studies: 13 niche systems
 
-- Pipeline with clear stages from new lead to won or lost
-- Missed-call text back so a caller never waits without a reply
-- Calendar and booking with reminders that ask for confirmation
-- Forms and funnels connected to workflows
-- Review requests after a completed job
-- Reactivation campaign for old leads
-- Follow-up sequences with human handover rules
+Each case study explains the problem, the system built, the workflow logic in plain steps, and the test checklist run before calling it done. Simple public versions only; the complete ready-to-import snapshots are on Gumroad.
 
-Case studies in this repo explain the problem, the build, the workflow logic, and the tests run before calling it done: trigger fired, message sent, appointment booked, pipeline stage moved, duplicate contact checked, and workflow execution log reviewed.
+| Niche | Case study |
+| --- | --- |
+| Plumbing | [case-studies/plumbing.md](case-studies/plumbing.md) |
+| HVAC | [case-studies/hvac.md](case-studies/hvac.md) |
+| Cleaning | [case-studies/cleaning.md](case-studies/cleaning.md) |
+| Dental | [case-studies/dental.md](case-studies/dental.md) |
+| Med Spa | [case-studies/med-spa.md](case-studies/med-spa.md) |
+| Roofing | [case-studies/roofing.md](case-studies/roofing.md) |
+| Landscaping | [case-studies/landscaping.md](case-studies/landscaping.md) |
+| Painting | [case-studies/painting.md](case-studies/painting.md) |
+| Car Wash and Detailing | [case-studies/car-wash.md](case-studies/car-wash.md) |
+| Real Estate | [case-studies/real-estate.md](case-studies/real-estate.md) |
+| Law Firm | [case-studies/law-firm.md](case-studies/law-firm.md) |
+| Chiropractic | [case-studies/chiropractic.md](case-studies/chiropractic.md) |
+| Auto Repair | [case-studies/auto-repair.md](case-studies/auto-repair.md) |
 
-## n8n workflows
+Every system includes a pipeline matched to the trade, missed-call text back, online booking with confirmation reminders, review requests at the right moment, reactivation for old leads, and human handover rules so automation pauses the moment a person replies with a real question.
 
-Small working automation demos with setup steps, sample input, expected output and failure handling. A silent failure costs more than a loud one, so every workflow includes an error path or alert.
+## n8n workflow demos
+
+Importable JSON, placeholder endpoints only, no credentials in the files. Setup steps, sample input and output, and failure handling are in [n8n/README.md](n8n/README.md).
+
+| Workflow | File |
+| --- | --- |
+| Lead follow-up reminder | [n8n/lead-follow-up-reminder.json](n8n/lead-follow-up-reminder.json) |
+| Missed call alert | [n8n/missed-call-alert.json](n8n/missed-call-alert.json) |
+| Daily ticket summary | [n8n/daily-ticket-summary.json](n8n/daily-ticket-summary.json) |
+
+## Checklists
+
+- [GoHighLevel launch checklist](checklists/gohighlevel-launch-checklist.md): account, pipeline, calendars, workflows, forms and the final test pass.
+- [Workflow testing checklist](checklists/workflow-testing-checklist.md): happy path, unhappy paths, evidence and safety for any automation.
 
 ## How I test
 
@@ -38,3 +59,4 @@ All links: https://linktr.ee/ghlsnapshotworks
 
 - GitHub: https://github.com/hassanraza5013
 - LinkedIn: https://www.linkedin.com/in/hassanraza5013/
+- Application Support Lab: https://github.com/hassanraza5013/application-support-lab
