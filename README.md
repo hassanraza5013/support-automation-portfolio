@@ -28,6 +28,12 @@ Small working automation demos with setup steps, sample input, expected output a
 4. Test the unhappy path: no reply, wrong number, cancelled booking.
 5. Confirm a human can take over at any point.
 
+## Full systems
+
+This repository holds simple public case studies and setup notes. The complete ready-to-import GoHighLevel snapshot systems are on my Gumroad store: https://ghlsnapshotworks.gumroad.com
+
+All links: https://linktr.ee/ghlsnapshotworks
+
 ## Connect
 
 - GitHub: https://github.com/hassanraza5013
